@@ -1,0 +1,123 @@
+/* Style całej aplikacji (importowane w main.jsx). Wspólne kolory i cień są zmiennymi CSS w :root,
+   dalej style kolejnych części: układ, pasek górny, wyszukiwarka, legenda, suwak, tooltip, panele. */
+:root {
+  --bg: #f4f3ef;
+  --ink: #1b1f2a;
+  --ink-2: #4a505c;
+  --muted: #7a8090;
+  --line: #e2e1dc;
+  --card: #ffffff;
+  --accent: #1f3c88;
+  --accent-2: #f28c28;
+  --shadow: 0 6px 24px rgba(20, 24, 40, 0.12);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--bg); font-size: 14px; line-height: 1.4; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h2 { font-size: 20px; margin: 2px 0; line-height: 1.2; }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-2); margin: 18px 0 8px; }
+.muted { color: var(--muted); }
+.num { text-align: right; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(0, 0, 0, 0.08); }
+.swatch.inline { margin: 0 0 0 4px; }
+
+/* układ: pasek u góry, pod nim mapa i (opcjonalnie) panel po prawej */
+.app { height: 100%; display: grid; grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1fr); }
+.app.with-panel { grid-template-columns: minmax(0, 1fr) min(440px, 50vw); }
+.main { position: relative; overflow: hidden; }
+.map-wrap, .map { position: absolute; inset: 0; }
+.panel { background: var(--card); border-left: 1px solid var(--line); overflow-y: auto; }
+.panel-body { padding: 16px 18px 28px; }
+.panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.panel-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.panel-actions { display: flex; gap: 6px; flex-shrink: 0; }
+/* wąski ekran (telefon): panel pod mapą zamiast obok niej */
+@media (max-width: 700px) {
+  .app.with-panel { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr 45vh; }
+  .panel { border-left: 0; border-top: 1px solid var(--line); }
+}
+
+/* pasek górny */
+.topbar { grid-column: 1 / -1; background: var(--card); border-bottom: 1px solid var(--line); z-index: 20; }
+.topbar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 7px 14px; }
+.topbar-row.sub { border-top: 1px solid var(--line); background: #faf9f6; }
+.hint { font-size: 12px; margin-left: auto; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), #4d6bd6); position: relative; flex-shrink: 0; }
+.brand-mark::after { content: ''; position: absolute; left: 7px; right: 7px; bottom: 7px; height: 9px; background: var(--accent-2); clip-path: polygon(0 100%, 30% 20%, 55% 70%, 100% 0, 100% 100%); }
+.brand-title { font-weight: 700; font-size: 15px; }
+.brand-sub { font-size: 11px; color: var(--muted); }
+.actions { margin-left: auto; display: flex; gap: 6px; }
+.seg { display: inline-flex; flex-wrap: wrap; background: #eeede8; border-radius: 8px; padding: 3px; }
+.seg button { border: 0; background: transparent; padding: 5px 11px; border-radius: 6px; color: var(--ink-2); font-weight: 500; font-size: 13px; }
+.seg button:disabled { opacity: 0.4; cursor: not-allowed; }
+.seg button.on { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); font-weight: 600; }
+.select { border: 1px solid var(--line); background: var(--card); border-radius: 7px; padding: 6px 8px; max-width: 100%; }
+label.inline { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-2); }
+.btn { border: 1px solid var(--line); background: var(--card); border-radius: 7px; padding: 6px 10px; font-size: 13px; font-weight: 500; color: var(--ink-2); }
+.btn:hover { border-color: #c9c8c2; color: var(--ink); }
+.btn.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.btn.small { padding: 4px 8px; font-size: 12px; }
+
+/* wyszukiwarka */
+.search { position: relative; width: min(300px, 100%); }
+.search input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; background: #faf9f6; }
+.search-results { position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--card); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); list-style: none; margin: 0; padding: 4px; max-height: 360px; overflow: auto; z-index: 40; }
+.search-results li { padding: 6px 8px; border-radius: 6px; cursor: pointer; display: flex; flex-direction: column; }
+.search-results li:hover { background: #eef1f9; }
+.hit-name { font-weight: 600; }
+.hit-sub { font-size: 11px; color: var(--muted); }
+
+/* elementy na mapie: legenda (lewy górny róg) i suwak lat (dół) */
+.overlay-left { position: absolute; left: 12px; top: 12px; z-index: 5; max-width: min(290px, 60%); }
+.overlay-bottom { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 5; display: flex; justify-content: center; }
+.legend { background: rgba(255, 255, 255, 0.94); border-radius: 10px; box-shadow: var(--shadow); padding: 10px 12px; }
+.legend-title { font-weight: 700; font-size: 13px; }
+.legend-sub { font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+.legend-items { display: flex; flex-direction: column; gap: 3px; max-height: 240px; overflow: auto; }
+.legend-items.ramp { gap: 1px; }
+.legend-items.ramp .swatch { border-radius: 2px; width: 22px; }
+.legend-item { display: flex; align-items: center; font-size: 12px; }
+.legend-item.small { font-size: 11px; }
+.legend-opacity { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
+.legend-foot { font-size: 11px; color: var(--muted); margin-top: 6px; }
+
+.year-slider { display: flex; align-items: center; gap: 14px; background: rgba(255, 255, 255, 0.95); border-radius: 14px; box-shadow: var(--shadow); padding: 10px 18px; width: min(720px, 100%); }
+.slider-track { flex: 1; position: relative; padding-bottom: 20px; margin: 0 14px 0 4px; }
+.slider-track input { width: 100%; margin: 0; accent-color: var(--accent); }
+.ticks { position: absolute; left: 0; right: 0; top: 24px; height: 16px; }
+.tick { position: absolute; transform: translateX(-50%); border: 0; background: none; font-size: 11px; color: var(--muted); padding: 0; }
+.tick.on { color: var(--ink); font-weight: 700; }
+.year-big { font-size: 26px; font-weight: 700; }
+
+/* tooltip po najechaniu na jednostkę */
+.tooltip { position: absolute; z-index: 10; pointer-events: none; background: rgba(255, 255, 255, 0.97); border-radius: 8px; box-shadow: var(--shadow); padding: 8px 10px; min-width: 200px; max-width: 270px; font-size: 12px; }
+.tooltip-title { font-weight: 700; font-size: 13px; }
+.tooltip-sub { color: var(--muted); font-size: 11px; margin-bottom: 4px; }
+.tooltip-note, .note { font-size: 11px; color: #8a5a00; background: #fff6e0; padding: 3px 6px; border-radius: 4px; margin: 4px 0; }
+.tooltip-main { font-size: 18px; font-weight: 700; margin: 2px 0 4px; }
+.tooltip-table { width: 100%; border-collapse: collapse; }
+.tooltip-turnout td { border-top: 1px solid var(--line); padding-top: 3px; }
+.tooltip-hint { color: var(--muted); font-size: 10px; margin-top: 4px; }
+
+/* tabele w panelach */
+.table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.table th, .table td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table th { color: var(--muted); font-weight: 600; font-size: 11px; }
+.table .num { text-align: right; }
+.chart { width: 100%; }
+
+/* ekran ładowania */
+.splash { height: 100%; display: grid; place-items: center; }
+.splash-card { background: var(--card); padding: 28px 36px; border-radius: 14px; box-shadow: var(--shadow); text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.error { color: #b3261e; }
+.spinner { width: 26px; height: 26px; border: 3px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* drobne poprawki kontrolek MapLibre */
+.maplibregl-ctrl-group { box-shadow: var(--shadow) !important; border-radius: 8px !important; }
+.maplibregl-ctrl-attrib { font-size: 10px; }

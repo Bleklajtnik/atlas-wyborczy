@@ -1,0 +1,25 @@
+year_from,year_to,src_teryt6,src_name,dst_teryt7,dst_name,kind,note
+2005,2005,146501,m. st. Warszawa,1465011,Warszawa,recode,Warszawa jako jedna gmina (kod 6-cyfrowy 146501)
+2007,2023,146502,Bemowo,1465011,Warszawa,recode,Dzielnica Warszawy – agregacja do m.st. Warszawa
+2007,2023,146503,Białołęka,1465011,Warszawa,recode,jw.
+2007,2023,146504,Bielany,1465011,Warszawa,recode,jw.
+2007,2023,146505,Mokotów,1465011,Warszawa,recode,jw.
+2007,2023,146506,Ochota,1465011,Warszawa,recode,jw.
+2007,2023,146507,Praga-Południe,1465011,Warszawa,recode,jw.
+2007,2023,146508,Praga-Północ,1465011,Warszawa,recode,jw.
+2007,2023,146509,Rembertów,1465011,Warszawa,recode,jw.
+2007,2023,146510,Śródmieście,1465011,Warszawa,recode,jw.
+2007,2023,146511,Targówek,1465011,Warszawa,recode,jw.
+2007,2023,146512,Ursus,1465011,Warszawa,recode,jw.
+2007,2023,146513,Ursynów,1465011,Warszawa,recode,jw.
+2007,2023,146514,Wawer,1465011,Warszawa,recode,jw.
+2007,2023,146515,Wesoła,1465011,Warszawa,recode,jw.
+2007,2023,146516,Wilanów,1465011,Warszawa,recode,jw.
+2007,2023,146517,Włochy,1465011,Warszawa,recode,jw.
+2007,2023,146518,Wola,1465011,Warszawa,recode,jw.
+2007,2023,146519,Żoliborz,1465011,Warszawa,recode,jw.
+2005,2011,022109,Wałbrzych,0265011,Wałbrzych,recode,Wałbrzych: w powiecie wałbrzyskim 2003-2012 (022109) – od 2013 ponownie miasto na prawach powiatu (0265)
+2005,2005,060608,Rejowiec,0603152,Rejowiec,recode,Rejowiec przeniesiony z powiatu krasnostawskiego do chełmskiego (2006)
+2005,2011,080910,Zielona Góra gm.,0862011,Zielona Góra,recode,Gmina wiejska Zielona Góra połączona z miastem 1.01.2015
+2005,2015,320304,Ostrowice,3203023,Drawsko Pomorskie,recode,Gmina Ostrowice zniesiona 1.01.2019 (zadłużenie) – większość obszaru włączona do Drawska Pomorskiego (reszta do Złocieńca); całość wyników przypisana do Drawska Pomorskiego
+2005,2007,180703,Dukla,1807102,Jaśliska,inherit,Gmina Jaśliska utworzona 1.01.2010 z części gminy Dukla – dla lat 2005-2007 poligon Jaśliska pokazuje wyniki (udziały) gminy Dukla; głosy nie są dublowane w agregatach

@@ -1,0 +1,432 @@
+{
+  "2005": {
+    "year": 2005,
+    "domestic_valid": 11769741,
+    "abroad_valid": 34935,
+    "turnout_pct": 40.57,
+    "turnout_pct_pkw": 40.57,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 11804676,
+        "pkw": 11804676,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "karty wydane",
+        "pipeline": 12263640,
+        "pkw": 12263640,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 12244903,
+        "pkw": 12244903,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "uprawnieni",
+        "pipeline": 30229031,
+        "pkw": 30229031,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = Prawo i Sprawiedliwość",
+        "pipeline": 3185714,
+        "pkw": 3185714,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PO = Platforma Obywatelska",
+        "pipeline": 2849259,
+        "pkw": 2849259,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Samoobrona = Samoobrona RP",
+        "pipeline": 1347355,
+        "pkw": 1347355,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "SLD = Sojusz Lewicy Demokratycznej",
+        "pipeline": 1335257,
+        "pkw": 1335257,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "LPR = Liga Polskich Rodzin",
+        "pipeline": 940762,
+        "pkw": 940762,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PSL = Polskie Stronnictwo Ludowe",
+        "pipeline": 821656,
+        "pkw": 821656,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 27.09.2005; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2005_roku"
+  },
+  "2007": {
+    "year": 2007,
+    "domestic_valid": 15995124,
+    "abroad_valid": 147078,
+    "turnout_pct": 53.88,
+    "turnout_pct_pkw": 53.88,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 16142202,
+        "pkw": 16142202,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 16477734,
+        "pkw": 16477734,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PO = Platforma Obywatelska",
+        "pipeline": 6701010,
+        "pkw": 6701010,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = Prawo i Sprawiedliwość",
+        "pipeline": 5183477,
+        "pkw": 5183477,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "LiD = Lewica i DemokraciD",
+        "pipeline": 2122981,
+        "pkw": 2122981,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PSL = Polskie Stronnictwo Ludowe",
+        "pipeline": 1437638,
+        "pkw": 1437638,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 23.10.2007; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2007_roku"
+  },
+  "2011": {
+    "year": 2011,
+    "domestic_valid": 14251931,
+    "abroad_valid": 117572,
+    "turnout_pct": 48.93,
+    "turnout_pct_pkw": 48.92,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 14369503,
+        "pkw": 14369503,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 15050027,
+        "pkw": 15050027,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "uprawnieni",
+        "pipeline": 30762931,
+        "pkw": 30762931,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PO = Komitet Wyborczy Platforma Obywatelska RP",
+        "pipeline": 5629773,
+        "pkw": 5629773,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = Komitet Wyborczy Prawo i Sprawiedliwość",
+        "pipeline": 4295016,
+        "pkw": 4295016,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Ruch Palikota = Komitet Wyborczy Ruch Palikota",
+        "pipeline": 1439490,
+        "pkw": 1439490,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PSL = Komitet Wyborczy Polskie Stronnictwo Ludowe",
+        "pipeline": 1201628,
+        "pkw": 1201628,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "SLD = Komitet Wyborczy Sojusz Lewicy Demokratycznej",
+        "pipeline": 1184303,
+        "pkw": 1184303,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 11.10.2011; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2011_roku"
+  },
+  "2015": {
+    "year": 2015,
+    "domestic_valid": 15026942,
+    "abroad_valid": 173729,
+    "turnout_pct": 50.81,
+    "turnout_pct_pkw": 50.92,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 15200671,
+        "pkw": 15200671,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 15595335,
+        "pkw": 15595335,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = Komitet Wyborczy Prawo i Sprawiedliwość",
+        "pipeline": 5711687,
+        "pkw": 5711687,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PO = Komitet Wyborczy Platforma Obywatelska RP",
+        "pipeline": 3661474,
+        "pkw": 3661474,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Kukiz'15 = Komitet Wyborczy Wyborców „Kukiz'15”",
+        "pipeline": 1339094,
+        "pkw": 1339094,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Nowoczesna = Komitet Wyborczy Nowoczesna Ryszarda Petru",
+        "pipeline": 1155370,
+        "pkw": 1155370,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Zjednoczona Lewica = Koalicyjny Komitet Wyborczy Zjednoczona Lewica SLD+TR+PPS+UP+Zieloni",
+        "pipeline": 1147102,
+        "pkw": 1147102,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PSL = Komitet Wyborczy Polskie Stronnictwo Ludowe",
+        "pipeline": 779875,
+        "pkw": 779875,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "KORWiN = Komitet Wyborczy KORWiN",
+        "pipeline": 722999,
+        "pkw": 722999,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Razem = Komitet Wyborczy Partia Razem",
+        "pipeline": 550349,
+        "pkw": 550349,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 27.10.2015; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2015_roku"
+  },
+  "2019": {
+    "year": 2019,
+    "domestic_valid": 18156276,
+    "abroad_valid": 314434,
+    "turnout_pct": 61.75,
+    "turnout_pct_pkw": 61.74,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 18470710,
+        "pkw": 18470710,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "karty wydane",
+        "pipeline": 18682535,
+        "pkw": 18682535,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 18678457,
+        "pkw": 18678457,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "uprawnieni",
+        "pipeline": 30253556,
+        "pkw": 30253556,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = KOMITET WYBORCZY PRAWO I SPRAWIEDLIWOŚĆ",
+        "pipeline": 8051935,
+        "pkw": 8051935,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "KO = KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI",
+        "pipeline": 5060355,
+        "pkw": 5060355,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "SLD = KOMITET WYBORCZY SOJUSZ LEWICY DEMOKRATYCZNEJ",
+        "pipeline": 2319946,
+        "pkw": 2319946,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PSL = KOMITET WYBORCZY POLSKIE STRONNICTWO LUDOWE",
+        "pipeline": 1578523,
+        "pkw": 1578523,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Konfederacja = KOMITET WYBORCZY KONFEDERACJA WOLNOŚĆ I NIEPODLEGŁOŚĆ",
+        "pipeline": 1256953,
+        "pkw": 1256953,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 14.10.2019; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2019_roku"
+  },
+  "2023": {
+    "year": 2023,
+    "domestic_valid": 21026899,
+    "abroad_valid": 569775,
+    "turnout_pct": 74.4,
+    "turnout_pct_pkw": 74.38,
+    "checks": [
+      {
+        "check": "głosy ważne (kraj + zagranica)",
+        "pipeline": 21596674,
+        "pkw": 21596674,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "karty wydane",
+        "pipeline": 21971603,
+        "pkw": 21971603,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "głosy oddane (karty ważne z urn)",
+        "pipeline": 21966891,
+        "pkw": 21966891,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "uprawnieni",
+        "pipeline": 29532595,
+        "pkw": 29532595,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "PiS = KOMITET WYBORCZY PRAWO I SPRAWIEDLIWOŚĆ",
+        "pipeline": 7640854,
+        "pkw": 7640854,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "KO = KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI",
+        "pipeline": 6629402,
+        "pkw": 6629402,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Trzecia Droga = KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE",
+        "pipeline": 3110670,
+        "pkw": 3110670,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Nowa Lewica = KOMITET WYBORCZY NOWA LEWICA",
+        "pipeline": 1859018,
+        "pkw": 1859018,
+        "diff": 0,
+        "ok": true
+      },
+      {
+        "check": "Konfederacja = KOMITET WYBORCZY KONFEDERACJA WOLNOŚĆ I NIEPODLEGŁOŚĆ",
+        "pipeline": 1547364,
+        "pkw": 1547364,
+        "diff": 0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "source": "Obwieszczenie PKW z 17.10.2023; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2023_roku"
+  }
+}

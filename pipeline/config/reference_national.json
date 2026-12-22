@@ -1,0 +1,21 @@
+{
+  "_comment": "Oficjalne wyniki ogólnopolskie wyborów do Sejmu (obwieszczenia PKW). valid = głosy ważne, cards_issued = karty wydane (podstawa frekwencji PKW), votes_cast = karty ważne wyjęte z urn / głosy oddane (w obwieszczeniach 2019 i 2023 PKW podaje tę liczbę jako głosujących). cards_issued dla 2019/2023 z oficjalnych plików KBW po okręgach. Źródła: obwieszczenia PKW cytowane w pl.wikipedia.org oraz oficjalne pliki KBW po okręgach (data/raw/kbw/<rok>).",
+  "2005": {"valid": 11804676, "cards_issued": 12263640, "votes_cast": 12244903, "eligible": 30229031, "turnout_pct": 40.57,
+           "source": "Obwieszczenie PKW z 27.09.2005; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2005_roku",
+           "parties": {"PiS": 3185714, "PO": 2849259, "Samoobrona": 1347355, "SLD": 1335257, "LPR": 940762, "PSL": 821656}},
+  "2007": {"valid": 16142202, "votes_cast": 16477734, "turnout_pct": 53.88,
+           "source": "Obwieszczenie PKW z 23.10.2007; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2007_roku",
+           "parties": {"PO": 6701010, "PiS": 5183477, "LiD": 2122981, "PSL": 1437638}},
+  "2011": {"valid": 14369503, "votes_cast": 15050027, "eligible": 30762931, "turnout_pct": 48.92,
+           "source": "Obwieszczenie PKW z 11.10.2011; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2011_roku",
+           "parties": {"PO": 5629773, "PiS": 4295016, "Ruch Palikota": 1439490, "PSL": 1201628, "SLD": 1184303}},
+  "2015": {"valid": 15200671, "votes_cast": 15595335, "turnout_pct": 50.92,
+           "source": "Obwieszczenie PKW z 27.10.2015; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2015_roku",
+           "parties": {"PiS": 5711687, "PO": 3661474, "Kukiz'15": 1339094, "Nowoczesna": 1155370, "Zjednoczona Lewica": 1147102, "PSL": 779875, "KORWiN": 722999, "Razem": 550349}},
+  "2019": {"valid": 18470710, "votes_cast": 18678457, "cards_issued": 18682535, "eligible": 30253556, "turnout_pct": 61.74,
+           "source": "Obwieszczenie PKW z 14.10.2019; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2019_roku",
+           "parties": {"PiS": 8051935, "KO": 5060355, "SLD": 2319946, "PSL": 1578523, "Konfederacja": 1256953}},
+  "2023": {"valid": 21596674, "votes_cast": 21966891, "cards_issued": 21971603, "eligible": 29532595, "turnout_pct": 74.38,
+           "source": "Obwieszczenie PKW z 17.10.2023; https://pl.wikipedia.org/wiki/Wybory_parlamentarne_w_Polsce_w_2023_roku",
+           "parties": {"PiS": 7640854, "KO": 6629402, "Trzecia Droga": 3110670, "Nowa Lewica": 1859018, "Konfederacja": 1547364}}
+}

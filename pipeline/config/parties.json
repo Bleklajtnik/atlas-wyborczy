@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {"id": "PIS",   "name": "Prawo i Sprawiedliwość",                              "short": "PiS",          "color": "#1f3c88"},
+    {"id": "PO",    "name": "Platforma Obywatelska / Koalicja Obywatelska",         "short": "PO / KO",      "color": "#f28c28"},
+    {"id": "LEW",   "name": "Lewica (SLD / LiD / Zjednoczona Lewica / Nowa Lewica)", "short": "Lewica", "color": "#d7263d"},
+    {"id": "PSL",   "name": "PSL / Trzecia Droga",                                  "short": "PSL / TD",     "color": "#2a9d4b"},
+    {"id": "KONF",  "name": "Konfederacja / KORWiN / Nowa Prawica / Platforma JKM",  "short": "Konfederacja", "color": "#14213d"},
+    {"id": "SAMO",  "name": "Samoobrona RP",                                        "short": "Samoobrona",   "color": "#9aa825"},
+    {"id": "LPR",   "name": "Liga Polskich Rodzin",                                 "short": "LPR",          "color": "#7a3e1d"},
+    {"id": "LIB",   "name": "Liberalne centrum (Partia Demokratyczna / Nowoczesna)", "short": "PD / .N", "color": "#4fb3e8"},
+    {"id": "RP",    "name": "Ruch Palikota",                                        "short": "Ruch Palikota","color": "#f2c531"},
+    {"id": "KUKIZ", "name": "Kukiz'15",                                             "short": "Kukiz'15",     "color": "#6b6b6b"},
+    {"id": "RAZEM", "name": "Partia Razem",                                         "short": "Razem",        "color": "#8e1a5e"},
+    {"id": "PJN",   "name": "Polska Jest Najważniejsza",                            "short": "PJN",          "color": "#5a7d9a"},
+    {"id": "BS",    "name": "Bezpartyjni Samorządowcy",                             "short": "Bezpartyjni",  "color": "#5c946e"},
+    {"id": "MN",    "name": "Mniejszość Niemiecka",                                 "short": "MN",           "color": "#c9a227"},
+    {"id": "INNE",  "name": "Pozostałe komitety",                                   "short": "Inne",         "color": "#b5b5b5"}
+  ],
+  "mapping": {
+    "2005": [
+      ["Liga Polskich Rodzin", "LPR"], ["Partia Demokratyczna", "LIB"], ["Prawo i Sprawiedliwo", "PIS"],
+      ["Sojusz Lewicy Demokratycznej", "LEW"], ["Platforma Obywatelska", "PO"], ["Polskie Stronnictwo Ludowe", "PSL"],
+      ["Korwin", "KONF"], ["Samoobrona", "SAMO"], ["Mniejszo", "MN"]
+    ],
+    "2007": [
+      ["Liga Polskich Rodzin", "LPR"], ["Prawo i Sprawiedliwo", "PIS"], ["Platforma Obywatelska", "PO"],
+      ["Polskie Stronnictwo Ludowe", "PSL"], ["Samoobrona Patriotyczna", "INNE"], ["^Samoobrona", "SAMO"],
+      ["Mniejszo", "MN"], ["Lewica i Demokraci", "LEW"]
+    ],
+    "2011": [
+      ["Prawo i Sprawiedliwo", "PIS"], ["Polska Jest Najwa", "PJN"], ["Sojusz Lewicy Demokratycznej", "LEW"],
+      ["Ruch Palikota", "RP"], ["Polskie Stronnictwo Ludowe", "PSL"], ["Platforma Obywatelska", "PO"],
+      ["Samoobrona", "SAMO"], ["Nowa Prawica", "KONF"], ["Mniejszo", "MN"]
+    ],
+    "2015": [
+      ["Prawo i Sprawiedliwo", "PIS"], ["Platforma Obywatelska", "PO"], ["Partia Razem", "RAZEM"], ["KORWiN", "KONF"],
+      ["Polskie Stronnictwo Ludowe", "PSL"], ["Zjednoczona Lewica", "LEW"], ["Kukiz", "KUKIZ"], ["Nowoczesna", "LIB"],
+      ["^Komitet Wyborczy Samoobrona", "SAMO"], ["Mniejszo", "MN"]
+    ],
+    "2019": [
+      ["KOALICJA OBYWATELSKA", "PO"], ["KONFEDERACJA", "KONF"], ["POLSKIE STRONNICTWO LUDOWE", "PSL"],
+      ["PRAWO I SPRAWIEDLIWO", "PIS"], ["SOJUSZ LEWICY DEMOKRATYCZNEJ", "LEW"], ["BEZPARTYJNI", "BS"], ["MNIEJSZO", "MN"]
+    ],
+    "2023": [
+      ["BEZPARTYJNI SAMORZ", "BS"], ["TRZECIA DROGA", "PSL"], ["NOWA LEWICA", "LEW"], ["PRAWO I SPRAWIEDLIWO", "PIS"],
+      ["KONFEDERACJA", "KONF"], ["KOALICJA OBYWATELSKA", "PO"], ["MNIEJSZO", "MN"]
+    ]
+  }
+}

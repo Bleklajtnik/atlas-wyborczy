@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/dist/
+
+# Dane surowe (pobierane skryptem pipeline/download.py) i pośrednie
+data/raw/prg/*.zip
+data/raw/prg/*.shp
+data/raw/prg/*.shx
+data/raw/prg/*.dbf
+data/raw/prg/*.prj
+data/raw/prg/*.cpg
+data/raw/prg/*.qmd
+data/raw/kbw/2023/wyniki_gl_na_listy_po_obwodach_sejm_csv/
+data/processed/*.gpkg
+
+
+# Systemowe
+.DS_Store
+Thumbs.db
+
+# Praca inżynierska (Word) – nie publikujemy
+*.docx
+*.doc
+~$*
